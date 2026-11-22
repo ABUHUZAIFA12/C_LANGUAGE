@@ -1,11 +1,13 @@
 #include <stdio.h>
 int main(){
 /*
+
     //PRINT GREETING.
     char name[50];
     scanf("%s", name);  //%s string ke liye use hua h
-    printf("hello %s, How you doin?\n", name);
+    printf("Hello %s, How you doing?\n", name);
     
+
     //PERIMETER AND AREA OF CIRCLE.
     double r;
     printf("ENTER THE RADIUS OF THE CIRCLE:-");
